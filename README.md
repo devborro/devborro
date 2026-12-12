@@ -20,7 +20,7 @@
 ### Conecte-se Comigo
 
 [![Instagram](https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=F778BA)](https://instagram.com/victorborro)
-[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=FF7B72)](mailto:victorsilvaborro@gmail.com)
+[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=FF7B72)](mailto:victorborro17@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,50:161B22,100:0D1117&height=90&section=footer" width="100%" alt="Footer wave banner" />
 
